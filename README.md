@@ -1,17 +1,7 @@
 <div align="center">
 
-# 👋 Hi, I'm Gayatri
-
-### 🐍 Python Developer | 📊 Data Science | 🤖 Machine Learning | 🧠 AI
-
-<p>
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:YOUR_EMAIL">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" alt="Email"/>
-  </a>
-</p>
+# 👋 Hey, I'm Gayatri Yerawar
+ 
 
 </div>
 
@@ -83,36 +73,6 @@ I believe in learning by doing and continuously improving my technical skills th
 
 ---
 
-### 📈 Machine Learning Concepts
-
-```text
-Supervised Learning
-        │
-        ├── Regression
-        └── Classification
-
-Unsupervised Learning
-        │
-        └── Clustering
-
-Model Evaluation
-        │
-        ├── Accuracy
-        ├── Precision
-        ├── Recall
-        ├── F1 Score
-        └── Confusion Matrix
-```
-
----
-
-### 🧠 Deep Learning
-
-Currently exploring:
-
-**Neural Networks • Deep Learning Fundamentals • Model Training • Model Evaluation**
-
----
 
 ### ✨ Generative AI & LLMs
 
@@ -127,23 +87,6 @@ Currently exploring:
 Learning and exploring:
 
 **AI Agents • Agentic Workflows • Tool Calling • Multi-Agent Systems • Autonomous AI Applications**
-
----
-
-## 🎓 Education & Training
-
-<table>
-<tr>
-<td><b>🎓 Education</b></td>
-<td>YOUR DEGREE / UNIVERSITY</td>
-</tr>
-
-<tr>
-<td><b>🐍 Python / Data Science</b></td>
-<td>Self-Learning & Hands-on Practice</td>
-</tr>
-
-</table>
 
 ---
 
@@ -240,18 +183,6 @@ I believe that consistent hands-on practice is the best way to strengthen techni
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=transparent&hide_border=true" width="48%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=transparent&hide_border=true" width="40%"/>
-
-</div>
-
----
-
 ## 💡 My Philosophy
 
 <div align="center">
@@ -262,26 +193,6 @@ I believe that consistent hands-on practice is the best way to strengthen techni
 
 </div>
 
----
 
-## 🤝 Let's Connect
-
-<div align="center">
-
-<a href="YOUR_LINKEDIN_URL">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
-</a>
-
- 
-
-<a href="mailto:YOUR_EMAIL">
-<img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail"/>
-</a>
-
-<br><br>
-
-⭐ If you find my projects useful, feel free to star them!
-
-</div>
 
 
